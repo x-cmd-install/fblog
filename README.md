@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.17.0` (2025-11-03)
-- **Last commit**: 2026-11-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 2
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 76 · **Open PRs**: 1 · **Closed issues**: 28 · **Open issues**: 3 · **Commits**: 406
+- **Releases**: 40 · **Merged PRs**: 77 · **Open PRs**: 0 · **Closed issues**: 28 · **Open issues**: 3 · **Commits**: 407
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-02 | 0 | 2 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-04 | 0 | 5 | 1 | 0 | 0 | 8 |
-| 360d | 2025-12-06 | 0 | 13 | 1 | 1 | 1 | 16 |
-| last720d | 2024-12-11 | 4 | 32 | 1 | 5 | 1 | 46 |
+| 30d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-03 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-03 | 0 | 3 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-05 | 0 | 6 | 0 | 0 | 0 | 9 |
+| 360d | 2025-12-07 | 0 | 14 | 0 | 1 | 1 | 17 |
+| last720d | 2024-12-12 | 4 | 33 | 0 | 5 | 1 | 47 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for fblog lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:26:32Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:13:32Z._
