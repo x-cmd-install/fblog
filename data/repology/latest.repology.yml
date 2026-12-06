@@ -190,6 +190,17 @@
     - mrjarviscraft+nix@gmail.com
   licenses:
     - WTFPL
+- repo: nix_stable_26_11
+  srcname: fblog
+  visiblename: fblog
+  version: 4.17.0
+  origversion: null
+  status: newest
+  summary: Small command-line JSON log viewer
+  maintainers:
+    - mrjarviscraft+nix@gmail.com
+  licenses:
+    - WTFPL
 - repo: nix_unstable
   srcname: fblog
   visiblename: fblog
