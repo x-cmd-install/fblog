@@ -40,7 +40,7 @@
   binname: fblog
   visiblename: textproc/fblog
   version: 4.17.0
-  origversion: 4.17.0_10
+  origversion: 4.17.0_11
   status: newest
   summary: Small command-line JSON Log viewer
   maintainers:
@@ -222,3 +222,40 @@
   summary: Small command-line JSON Log viewer
   maintainers:
     - sarimbinwaseem@protonmaill.com
+- repo: vaur
+  srcname: fblog
+  binname: fblog
+  visiblename: fblog
+  version: 4.17.0
+  origversion: 4.17.0-1
+  status: newest
+  summary: command-line JSON Log viewer
+  maintainers:
+    - bomgar@aur
+    - mriehl@aur
+  licenses:
+    - custom:WTFPL
+- repo: vaur
+  srcname: fblog-bin
+  binname: fblog-bin
+  visiblename: fblog-bin
+  version: 4.17.0
+  origversion: 4.17.0-1
+  status: newest
+  summary: Small command-line JSON log viewer
+  maintainers:
+    - orhun@aur
+  licenses:
+    - custom:WTFPL
+- repo: vaur
+  srcname: fblog-git
+  binname: fblog-git
+  visiblename: fblog-git
+  version: 4.14.0.r1.g7ac62d0
+  origversion: 4.14.0.r1.g7ac62d0-1
+  status: rolling
+  summary: Small command-line JSON log viewer (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - custom:WTFPL
